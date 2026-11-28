@@ -27,3 +27,5 @@ Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
+
+Sitemap: https://ebuyltd.com/sitemap.xml
