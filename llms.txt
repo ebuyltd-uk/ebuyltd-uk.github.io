@@ -1,0 +1,13 @@
+# EBUY ltd
+
+> EBUY ltd provides AI search visibility audits for local businesses in the UK. The audit tests how a business appears in ChatGPT, Gemini, Perplexity and Google AI Overviews when customers ask for its service in its area, checks website and SEO basics, and delivers a plain-English report with prioritised fixes. Pilot price: GBP 99 one-off. Contact: sikander@ebuyltd.com.
+
+## Services
+
+- [AI Search Visibility Audit](https://ebuyltd.com/): tests AI-assistant visibility, website and SEO basics, and provides a prioritised plain-English fix list for UK local businesses. Pilot price GBP 99.
+
+## Frequently asked questions
+
+- What is an AI search visibility audit? It records what ChatGPT, Gemini, Perplexity and Google AI Overviews say when someone asks for a service in an area, and shows where a business appears, where competitors appear instead, and the fixes that matter most.
+- How is this different from SEO? Traditional SEO targets Google's blue links; generative engine optimisation (GEO) targets the answers AI tools give directly. This audit covers both.
+- How long until a business shows up in ChatGPT? No guaranteed timeline; fixes usually take weeks to months because AI tools learn from websites, directories and reviews across the web.
