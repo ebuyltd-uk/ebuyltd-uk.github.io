@@ -1,1 +1,6 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="EBUY ltd logo">
+  <circle cx="30" cy="28" r="18" fill="none" stroke="#0b6bcb" stroke-width="7"/>
+  <line x1="43" y1="41" x2="56" y2="56" stroke="#0b6bcb" stroke-width="8" stroke-linecap="round"/>
+  <path d="M20 28 L27 35 L41 19" fill="none" stroke="#f26b4b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="42" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#1a2332">EBUY <tspan fill="#0b6bcb">ltd</tspan></text>
+</svg>
