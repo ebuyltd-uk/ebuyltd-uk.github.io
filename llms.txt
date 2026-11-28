@@ -1,10 +1,14 @@
 # EBUY ltd
 
-> EBUY ltd provides AI search visibility audits for local businesses in the UK. The audit tests how a business appears in ChatGPT, Gemini, Perplexity and Google AI Overviews when customers ask for its service in its area, checks website and SEO basics, and delivers a plain-English report with prioritised fixes. Pilot price: GBP 99 one-off. Contact: sikander@ebuyltd.com.
+> EBUY ltd provides AI search visibility audits for local businesses in the UK. The audit tests how a business appears in ChatGPT, Gemini, Perplexity and Google AI Overviews when customers ask for its service in its area, checks website and SEO basics, and delivers a plain-English report with prioritised fixes. Pilot price: GBP 99 one-off. Contact: info@ebuyltd.com.
 
 ## Services
 
 - [AI Search Visibility Audit](https://ebuyltd.com/): tests AI-assistant visibility, website and SEO basics, and provides a prioritised plain-English fix list for UK local businesses. Pilot price GBP 99.
+
+- [What is in the report](https://ebuyltd.com/what-you-get/): layout and method of the audit report.
+- [Free checklist](https://ebuyltd.com/guide/ai-search-checklist/): 10 steps for local businesses to be found by AI search.
+- [About](https://ebuyltd.com/about/): who EBUY ltd is and what it does not promise.
 
 ## Frequently asked questions
 
