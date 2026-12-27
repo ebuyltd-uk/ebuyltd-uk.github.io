@@ -1,6 +1,6 @@
-# EBUY ltd
+# eBuy Ltd
 
-> EBUY ltd provides AI search visibility audits for local businesses in the UK. The audit tests how a business appears in ChatGPT, Gemini, Perplexity and Google AI Overviews when customers ask for its service in its area, checks website and SEO basics, and delivers a plain-English report with prioritised fixes. Pilot price: GBP 99 one-off. Contact: info@ebuyltd.com.
+> eBuy Ltd provides AI search visibility audits for local businesses in the UK. The audit tests how a business appears in ChatGPT, Gemini, Perplexity and Google AI Overviews when customers ask for its service in its area, checks website and SEO basics, and delivers a plain-English report with prioritised fixes. Pilot price: GBP 99 one-off. Contact: info@ebuyltd.com.
 
 eBuy Ltd is based in Burnley, UK, and provides in-person report walkthroughs for clients in Burnley and nearby towns, alongside online audits for businesses across the UK.
 
@@ -10,10 +10,11 @@ eBuy Ltd is based in Burnley, UK, and provides in-person report walkthroughs for
 
 - [What is in the report](https://ebuyltd.com/what-you-get/): layout and method of the audit report.
 - [Free checklist](https://ebuyltd.com/guide/ai-search-checklist/): 10 steps for local businesses to be found by AI search.
-- [About](https://ebuyltd.com/about/): who EBUY ltd is and what it does not promise.
+- [About](https://ebuyltd.com/about/): who eBuy Ltd is and what it does not promise.
 
 ## Frequently asked questions
 
 - What is an AI search visibility audit? It records what ChatGPT, Gemini, Perplexity and Google AI Overviews say when someone asks for a service in an area, and shows where a business appears, where competitors appear instead, and the fixes that matter most.
 - How is this different from SEO? Traditional SEO targets Google's blue links; generative engine optimisation (GEO) targets the answers AI tools give directly. This audit covers both.
 - How long until a business shows up in ChatGPT? No guaranteed timeline; fixes usually take weeks to months because AI tools learn from websites, directories and reviews across the web.
+
